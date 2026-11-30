@@ -1,4 +1,39 @@
-# Portafolio de Cuauhtemoc Guillermo Gómez Dueñas
+# Cuauhtémoc Guillermo Gómez Dueñas
+
+### Managing Director | CAIO · CTO · CDTO | Applied AI, Agentic Engineering, Data Intelligence & Enterprise Architecture
+
+**Enterprise AI Engineering · Healthcare & Commercial Biopharma · Industrial IT/OT · Business Transformation**
+
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-Executive_Profile-0A66C2?logo=linkedin)](https://www.linkedin.com/in/cuauhtemocgomez) [![Professional Portfolio](https://img.shields.io/badge/GitHub-Executive_Portfolio-254D76)](https://github.com/guillermo-gomez) [![Credentials](https://img.shields.io/badge/CTO%20%7C%20CDTO%20%7C%20CAIO-Certifications-27664F)](https://www.credential.net/profile/cuauhtemocguillermogomez/wallet)
+
+I lead enterprise architecture, Applied AI and digital transformation through **business outcomes, commercial/operational decision intelligence, solution governance and measurable engineering quality**. The portfolio below distinguishes commercial work, client engagements, R&D and educational resources.
+
+## Healthcare, Bioengineering & Commercial Biopharma
+
+**Architecture strategy, AI-enabled knowledge, regulated data and clinical interoperability** — an extension of my broader Managing Director / CAIO / CTO / CDTO portfolio, not a change in executive professional title.
+
+| Area | Relevant experience |
+| --- | --- |
+| **Enterprise Architecture** | TOGAF 9.2, ArchiMate; business, application, data and technology architecture, strategy and governance |
+| **Healthcare & Life Sciences** | FHIR, HL7, OMOP, DICOM, IoMT, biomarker-related data and clinical interoperability research |
+| **Commercial Biopharma** | PantherX Rare — rare-disease specialty-pharmacy information, manufacturer/payer documentation, market-access knowledge and supervised RAG reference workflows |
+| **Regulated Operations** | Sedgwick — healthcare operations, case-management document intelligence, process traceability and privacy-aware information architecture |
+| **Clinical Laboratory & Bioengineering** | Labs CHOPO, biomarkers, biosensors, medical imaging, signal acquisition, MATLAB and research prototypes |
+| **Applied AI** | AITESYS, agentic AI, RAG, semantic search, evidence-grounded evaluations, model risk and human approvals |
+| **Enterprise Platforms** | SAP, Dynamics, ERP/CRM, APIs, cloud/hybrid integration and governed pipelines |
+| **Executive Governance** | Portfolio management, P&L, ROI, leadership, DAMA/DCAM, cyber risk, SRE/SLI/SLO and DR/BCP |
+
+**Selected experience:** **PantherX Rare** (controlled knowledge workflows for rare-disease specialty pharmacy); **Sedgwick** (regulated healthcare document intelligence and case-management traceability); **Laboratorios Chopo** (clinical-laboratory knowledge, data-quality and biomarker analytics); **GAMAM Clinics / CECAPMKG / Hospital AICAW** (supervised, non-diagnostic biomedical research concepts).
+
+**Status:** these cases are documented as architecture, solutioning, design or R&D contexts. The PantherX 40–70% search-time improvement, >90% retrieval accuracy and 100% cited-answer figures are **proposed design targets**, *not* validated commercial production results. Named customer implementations, commercial pharma platform deployment and patient-care outcomes are not inferred.
+
+**[Explore Healthcare, Bioengineering & Commercial Biopharma domain cases →](./HEALTHCARE_BIOPHARMA.md)**
+
+---
+
+## Historical Technical Portfolio & Professional Background
+
+*The following prior portfolio material is retained for historical context. Individual claims and dates are not independently audited by GitHub; see the domain case pages above for clearly scoped, evidence-aware summaries.*
 
 ## Perfil Profesional
 
