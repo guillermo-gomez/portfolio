@@ -6,7 +6,9 @@
 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-Executive_Profile-0A66C2?logo=linkedin)](https://www.linkedin.com/in/cuauhtemocgomez) [![Professional Portfolio](https://img.shields.io/badge/GitHub-Executive_Portfolio-254D76)](https://github.com/guillermo-gomez) [![Credentials](https://img.shields.io/badge/CTO%20%7C%20CDTO%20%7C%20CAIO-Certifications-27664F)](https://www.credential.net/profile/cuauhtemocguillermogomez/wallet)
 
-I lead enterprise architecture, Applied AI and digital transformation through **business outcomes, commercial/operational decision intelligence, solution governance and measurable engineering quality**. The portfolio below distinguishes commercial work, client engagements, R&D and educational resources.
+## EXECUTIVE PROFILE
+
+Managing Director, CAIO, CTO and CDTO with 30+ years of enterprise technology, operations and architecture leadership, including executive transformation across multinational manufacturing, logistics, healthcare-adjacent interoperability and regulated / mission-critical environments. Lead business, data, application, technology and AI architectures using TOGAF-aligned governance, integration roadmaps, portfolio economics and human-controlled automation. Experience in Azure-connected healthcare / life-sciences R&D prototypes using FHIR, HL7, OMOP, DICOM and IoMT, together with enterprise ERP/CRM integration, AI platforms, analytics, data governance and executive stakeholder management. Positioned to transfer these capabilities into Commercial Biopharma architecture; direct ownership of pharmaceutical commercial CRM, Veeva, HCP/HCO engagement, field-force, market access or pharmacovigilance platforms is not documented and is not claimed.
 
 ## Healthcare, Bioengineering & Commercial Biopharma
 
@@ -31,17 +33,11 @@ I lead enterprise architecture, Applied AI and digital transformation through **
 
 ---
 
-## Historical Technical Portfolio & Professional Background
+## Selected Historical Engagements & Technical Portfolio
 
-*The following prior portfolio material is retained for historical context. Individual claims and dates are not independently audited by GitHub; see the domain case pages above for clearly scoped, evidence-aware summaries.*
+*Supporting project detail is retained for technical evaluation only. The roles below are historical engagement descriptions and do not replace the executive title or profile above. Legacy project claims and dates have not been independently audited.*
 
-## Perfil Profesional
-
-I am a Sr. Data Scientist | Sr. Enterprise Architect | Operations Director Sr. | Lean Champion Consultant (Lean Six Sigma Certified) specialized in Supply Chain with over 12 years of experience in enterprise architecture, 9 years in data architecture and 18 years of experience as a Supply Chain Architect. I have worked in diverse industrial environments, applying my knowledge in cloud computing, smart health, and smart manufacturing to optimize processes and improve strategic decision-making.
-
-## Professional Experience
-
-### Enterprise Data Architect Sr. | Supply Chain Architect Sr. | MLOps Architect Sr.
+### Earlier enterprise architecture, data and supply-chain engagements
 
 - **Tekshapers, Inc formerly Warrior Tech Solutions ** (Oct 2011 - Today)
   - Roles: Enterprise Architect Director, Azure Data Architect Sr., Supply Chain Architect Sr, MLOps Architect Sr.
