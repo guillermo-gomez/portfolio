@@ -27,12 +27,29 @@ The links below are *evidence of material available to inspect*, not a claim tha
 | Repository | Why review it | Evidence category |
 | --- | --- | --- |
 | [AI / LLM Solutions Architect Project](https://github.com/guillermo-gomez/Repo-AI-LLM-Solutions-Architect-Project) | Cloud-agnostic architecture and evaluation criteria for an AI/LLM solution | Training / reference template |
-| [RAG DeepSeek](https://github.com/guillermo-gomez/RAG_DeepSeek) | Retrieval-augmented AI engineering exploration | Public technical project; verify status in repo |
+| [RAG DeepSeek](https://github.com/guillermo-gomez/RAG_DeepSeek) | Reserved repository; no commit history returned at audit | Empty / not a featured work sample |
 | [Architecture Decision Record](https://github.com/guillermo-gomez/architecture-decision-record) | ADR approaches and reusable templates | Reference resource; third-party attribution applies |
 | [IoMT / FHIR](https://github.com/guillermo-gomez/iomt-fhir) | Healthcare interoperability exploration | Public technical project; verify status in repo |
 | [Cloud Lakehouse Labs](https://github.com/guillermo-gomez/cloud-lakehouse-labs) | Data engineering and lakehouse exercises | Laboratory / learning |
 | [Picking Route](https://github.com/guillermo-gomez/picking-route) | Operations-research and routing exploration | Public technical project; verify status in repo |
 | [MES Critical Manufacturing](https://github.com/guillermo-gomez/MES_Critical_Manufacturing) | Industrial MES CLI reference | **Fork / upstream project** — not claimed as original author |
+
+## GitHub engineering activity — audited snapshot
+
+> **Scope and attribution:** GitHub-connected account snapshot, 29 Nov 2026 (Mexico local date). Counts are repository-level and **include other authors and upstream history where present**. They are not a personal contribution count, a productivity score, or a DORA report. The external-facing profile is strongest when these distinctions are explicit.
+
+| Signal | Observed value | Interpretation |
+| --- | ---: | --- |
+| Accessible repositories | **51** | **41 public · 10 private**; includes forks, learning resources and empty projects |
+| `portfolio` commits on default branch | **9** | Repo history at audit; excludes this proposed change pending merge |
+| `cloud-lakehouse-labs` commits | **38** | Repository history, not verified individual authorship |
+| `Repo-AI-LLM-Solutions-Architect-Project` commits | **36** | Repository history / educational reference |
+| `picking-route` commits | **22** | Repository history |
+| `rag_basico` commits | **3** | Repository history |
+| `portfolio` pull requests | **1 open draft** | Executive README update; **not merged** |
+| `RAG_DeepSeek` | **Empty Git repository** | Not counted as a delivered code example |
+
+**Measurement notes:** These five sampled repositories contain 108 default-branch commits in their retrieved histories (9 + 38 + 36 + 22 + 3), but that sum is **not** the number of commits authored by this account. A full authored-commit, PR, review, release and workflow audit requires scope, identity attribution and pagination. See [Engineering Metrics & SRE Evidence](./ENGINEERING_METRICS.md).
 
 ## Agentic software engineering: evidence I measure
 
@@ -71,6 +88,10 @@ Observability (quality, traces, latency, cost, adoption)
 **Decision optimization:** constrained inventory or picking-route example with explicit objective functions, assumptions and reproducible benchmarks. Commercial solver familiarity must be distinguished from a production solver deployment.
 
 **AI SDLC acceleration:** a controlled comparison of conventional and agent-assisted development with automated tests and quality gates. Any speedup must be backed by the same work scope and run evidence.
+
+## DORA, SRE and recoverability
+
+Read the [Engineering Metrics & SRE Evidence](./ENGINEERING_METRICS.md) scorecard for deployment frequency, change lead time, change failure rate, failed-deployment recovery time, deployment rework, SLI/SLO/SLA, incident MTTR, RTO, RPO and disaster recovery controls. **Metrics without supporting deployment and incident data are explicitly marked not yet measured; they are not reported as zero.**
 
 ## Confidentiality, licensing and provenance
 
