@@ -33,6 +33,63 @@ Managing Director, CAIO, CTO and CDTO with 30+ years of enterprise technology, o
 
 ---
 
+## Industrial Automation, MES, SCADA & Agentic Manufacturing
+
+**Executive IT/OT architecture and manufacturing digitalization | ISA-95 Levels 0–4 · RAMI 4.0**
+
+My manufacturing and enterprise architecture background covers shop-floor data acquisition, production execution, SCADA/HMI, equipment interfaces, quality and traceability, maintenance, manufacturing analytics and integration between industrial systems and enterprise ERP. It complements—not replaces—my **Managing Director | CAIO · CTO · CDTO** leadership positioning.
+
+| Capability | Experience and technology scope | Evidence boundary |
+| --- | --- | --- |
+| **Manufacturing Execution (MES/MOM)** | SAP ME / SAP Manufacturing Execution, SAP MII, production orders, BOM/routing, work centers, WIP, SFC tracking, product genealogy, quality, OEE and downtime | Prior manufacturing résumés describe SAP ME/MII integration experience; implementation scope varies by client |
+| **SAP ERP ↔ shop-floor integration** | SAP R/3, ECC; S/4HANA transformation architecture; SAP Plant Connectivity (PCo) interface patterns, APIs, SQL and controlled event transfer | **SAP PCo and S/4HANA are described as integration/transition patterns**; no unverified production migration is claimed |
+| **SCADA / HMI / Industrial Data** | **atvise SCADA, atvise Connect**, AVEVA, Rockwell **FactoryTalk** including Transaction Manager; acquisition, alarm/event handling, timestamps and historian/interface design | Platform experience is documented; specific installed-version or commissioned-plant claims require project evidence |
+| **PLC and controls** | Allen-Bradley / Rockwell PLC connectivity; ABB AC500 / Automation Builder engineering ecosystem; tag mapping and supervised PLC↔SCADA/MES interface design | Automation Builder / AC500 appear in documented tool and design scope; live PLC programming or site commissioning is not inferred |
+| **Industrial interoperability** | OPC UA, Modbus, BACnet, KNX, DALI; gateway boundary definitions, telemetry quality and authorized APIs | Protocol-level familiarity and architecture are documented; not every protocol was deployed in every named project |
+| **Operational excellence** | SMT/PCBA, NPI, Lean Six Sigma, DMAIC, VSM, TPM, POLCA, FPY/ppm, SPC, OEE, MTTR/MTBF and industrial reliability | Career manufacturing/operating experience; individual outcome attribution depends on the project |
+| **Industrial agentic AI** | Multi-agent software engineering, automatic test–evaluate–correct–verify loops, governed technical reviews, synthetic industrial event simulations and predictive-analytics concepts | **Engineering / R&D patterns**, not evidence of autonomous control of live equipment |
+| **Governance and resilience** | TOGAF / ADRs, architecture review, security zoning, SLI/SLO/SLA, DORA-oriented software delivery evidence, RTO/RPO/DR, HITL approvals | Operational compliance or recovery performance must be backed by actual measurements |
+
+### ISA-95 L0–L4 architecture scope
+
+```text
+L4 | Enterprise operations: SAP R/3 · ECC · S/4HANA roadmap · ERP / analytics
+   ↕ Business orders / master data / confirmations through governed interfaces
+L3 | Manufacturing operations: SAP ME/MES · MII · PCo integration patterns
+   | MOM / quality / genealogy / dispatch / maintenance · EPOC-0006 domain
+   ↕ Contextualized events, validated data contracts and approved commands
+L2 | Supervisory layer: atvise SCADA · atvise Connect · AVEVA · FactoryTalk
+   | HMI · alarms · historian · tagged industrial telemetry
+   ↕ OPC UA / Modbus and applicable industrial connectivity gateways
+L1 | Basic control: Allen-Bradley PLC / ABB AC500 engineering ecosystems
+   ↕ Deterministic control and I/O
+L0 | Physical process: sensors · actuators · drives · machines · equipment
+```
+
+*RAMI 4.0 provides complementary lifecycle, hierarchy and architecture-layer viewpoints; it is not an extra ISA-95 “Level 5.” The diagram is a conceptual reference, not a plant's as-built architecture.*
+
+### Documented industrial and enterprise examples
+
+- **Beverage-industry / ARTIFEX:** **USD 1.5M reported licensing cost avoidance** in MES/SCADA-to-SAP integration alternatives; technical/economic architecture and commercial risk analysis, as described in earlier résumés.
+- **CEMEX:** enterprise integration, industrial analytics, SAP / IoT / process information and human-supervised optimization; **5–6% higher production and 3–6% lower energy consumption** are previously reported client/program outcomes, not newly audited figures.
+- **PUMA / Miebach:** evaluated **7 third-party logistics providers** and AS/400 WMS-to-SAP S/4HANA Cloud Retail target architecture; planned migration rather than confirmed production cutover.
+- **Manufacturing leadership:** earlier plant management and SMT/PCBA responsibilities connect enterprise technology with manufacturing execution, quality, maintenance, capacity and financial decisions.
+- **PEMEX-related sector exposure:** named in earlier résumés, but specific role, commissioned equipment, dates and business outcomes have not been reconciled; no project-specific implementation claims are made here.
+
+### EPOC-0006 · Digital Manufacturing Lab — agentic engineering R&D
+
+**Private engineering initiative:** architecture and test harness for MES/MOM reliability, industrial operations, interfaces and *vertical-slice* development. The roadmap describes a modular evolution from existing MVC boundaries toward **hexagonal ports/adapters**, without a big-bang rewrite.
+
+- **AI-accelerated SDLC:** agent-assisted requirements, architecture/ADRs, implementation, automated regression, correction loops, quality gates and documented acceptance evidence.
+- **Industrial integration design:** semantic gateway / adapters for SAP ME, MII, PCo and non-SAP systems; synthetic lab data and read-only connectivity checkpoints before any approved real interface.
+- **Safety boundary:** AI/LLM agents **do not directly actuate PLCs, override safety systems or post uncontrolled industrial writes**. Human authorization and deterministic OT protections remain mandatory.
+- **Measured local laboratory checkpoint:** **148/148 tests reported passing for local v0.7.2** in project roadmap evidence. This is **not** verified production CI, completed G9 authorization, external SAP connectivity or a publicly reproducible industrial deployment.
+- **Governed roadmap:** Frente A prioritized for functional vertical slices; Frente B DevSecOps/rollout enhancements deferred until agreed gates. DORA and SRE objectives must be measured from actual release and incident telemetry.
+
+The EPOC-0006 implementation repository remains **private**; this public summary deliberately excludes credentials, PLC logic, customer architecture, machine signals and proprietary source.
+
+---
+
 ## Selected Historical Engagements & Technical Portfolio
 
 *Supporting project detail is retained for technical evaluation only. The roles below are historical engagement descriptions and do not replace the executive title or profile above. Legacy project claims and dates have not been independently audited.*
