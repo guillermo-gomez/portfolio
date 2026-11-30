@@ -1,222 +1,82 @@
-# Portafolio de Cuauhtemoc Guillermo Gómez Dueñas
+# Cuauhtémoc Guillermo Gómez Dueñas
+### Managing Director | CAIO · CTO · CDTO | Applied AI, Data Intelligence & Enterprise Operations
 
-## Perfil Profesional
+**AI engineering portfolio for executive, architecture, and technical reviewers**
 
-I am a Sr. Data Scientist | Sr. Enterprise Architect | Operations Director Sr. | Lean Champion Consultant (Lean Six Sigma Certified) specialized in Supply Chain with over 12 years of experience in enterprise architecture, 9 years in data architecture and 18 years of experience as a Supply Chain Architect. I have worked in diverse industrial environments, applying my knowledge in cloud computing, smart health, and smart manufacturing to optimize processes and improve strategic decision-making.
+I build and govern enterprise AI, data, automation, and software platforms with an emphasis on measurable business value, operational reliability, and responsible deployment. My work spans executive solution architecture, retail and supply chain, industrial systems, and research-oriented agentic software engineering.
 
-## Professional Experience
+📍 Guadalajara, Mexico · North America / LATAM  
+[LinkedIn](https://www.linkedin.com/in/cuauhtemocgomez) · [ARTIFEX](https://en.artifex-consulting.io/) · [Executive credentials](https://credly.com/users/cuauhtemoc-guillermo-gomez-duenas.f0fec1fd/badges)
 
-### Enterprise Data Architect Sr. | Supply Chain Architect Sr. | MLOps Architect Sr.
+> **Evidence policy:** A public repository may be a learning exercise, a fork, a reference architecture, a prototype, or a production-related contribution. These are **not interchangeable**. Project ownership, implementation status, client outcomes and measured benchmarks are described separately. No confidential client data, access credentials, or proprietary implementation details are intentionally published here.
 
-- **Tekshapers, Inc formerly Warrior Tech Solutions ** (Oct 2011 - Today)
-  - Roles: Enterprise Architect Director, Azure Data Architect Sr., Supply Chain Architect Sr, MLOps Architect Sr.
-  - Key Projects: Warehouse optimization with AGV, PTL, PTS, and computer vision in ERP systems 
-    - **Technologies Used**
-    - **Machine Learning**: Implemented computer vision algorithms for real-time inventory tracking and anomaly detection.
-    - **Optimization Tools**: Utilized CPLEX and Google OR-Tools for optimizing routing and scheduling tasks.
-    - **Programming Languages**: Python, C++, MATLAB.
-      
-  - Key Projects: Financial Services
-    - **Technologies Used**
-    - **Machine Learning: Machine Learning algorithms such as Random Forest, Logistic Regression, or Gradient Boosting Machines (GBM).
-    - **Risk Analysis: Statistical analysis and modeling, Monte Carlo simulations for risk assessment.
-    - **Purchase/Churn Prediction: Machine Learning algorithms like Logistic Regression, Decision Trees, or Neural Networks, Customer segmentation techniques.
-    - **Marketing Campaign Personalization: Customer segmentation based on demographics, behavior, or transaction history, A/B testing for campaign optimization.
-    - **Programming Languages**: R, Python,.
+## What I bring to technology leadership
 
-- **Sali Consultores | Corporativo Palermo (Holding)** (May 2011 - Sept 2021)
-  - Roles: Enterprise Architect Director, Azure Data Architect, Supply Chain Architect, MLOps Architect
-  - Key Projects: Warehouse Predictive Maintenance in ERP systems, Demand Forecasting, Stock Optimization, Defective Product Detection
-    - **Technologies Used**
-    - ** Predictive Maintenance: IoT (Internet of Things) sensors for real-time monitoring of equipment.
-    - ** MS Dynamic NAV Demand Forecasting: Time series forecasting models such as ARIMA, Exponential Smoothing, or Prophet.
-    - ** Warehouse Optimization: Developed layout and picking route optimization with  Manhattan distance or Hamiltonian Path integrated with ERP MS Dynamic NAV, Improving throughput 30% in operational efficiency.
-    - ** Stock Optimization: Demand forecasting models to predict future demand, Just-in-Time (JIT) inventory management principles, upply chain visibility tools for tracking inventory in real-time.
-    - ** Defective Product Detection: Computer vision technologies for visual inspection of products, Quality control software for analyzing product defects, Integration with manufacturing systems for real-time defect detection.
-  - Libraries used: TensorFlow, scikit-learn, ARIMA, Scikit-learn (Random Forest, Logistic Regression, GBM), Monte Carlo simulations.
+| Business and engineering capability | What I focus on |
+| --- | --- |
+| **Commercial and operating execution** | P&L, TCO / ROI, architecture trade-offs, investment cases, executive delivery and measurable outcomes |
+| **Agentic AI engineering** | Multi-agent orchestration, RAG, model/tool routing, evaluation, human approval and AI-accelerated SDLC |
+| **Data and decision intelligence** | Python, SQL, semantic/data contracts, analytics, statistical modeling, mathematical and constrained optimization |
+| **Reliability and governance** | SRE, SLIs/SLOs, traces and cost per request, AI security, tests, release gates, ADRs |
+| **Enterprise / industrial architecture** | ERP/WMS/MES, cloud and hybrid integration, IT/OT, manufacturing and regulated environments |
 
+## Selected public repositories
 
-- **AITESYS (Artificial Intelligence Technologies System)** (Jun 2011 - Nov 2021)
-  - Roles: Enterprise Architect Director (Freelance – Contract)
-  - Clients: Sinec Techn, KADesign, Techno plating
-  - Key Projects: Implementation of machine learning and smart manufacturing solutions | Retail Fast Fashion.
-    - ** Machine Learning for Manufacturing: Implemented predictive maintenance models reducing downtime by 25%.
-    - ** Recommendation System: Collaborative filtering algorithms such as user-based or item-based recommendation, Content-based filtering algorithms that recommend items based on user preferences.
-    - ** Up-selling and Cross-selling: Machine Learning algorithms for analyzing customer purchase patterns, Customer segmentation techniques for targeted marketing.
-    - ** Inventory Planning: Demand forecasting models for predicting future demand, Inventory optimization software for determining optimal stock levels, Real-time data analytics for monitoring inventory levels and trends.
-    - ** Market Segmentation: Clustering algorithms such as K-means or hierarchical clustering for grouping customers based on similarities, Customer relationship management (CRM) systems for managing customer interactions and segmentation.
-  - Libraries used: TensorFlow, scikit-learn, ARIMA, Prophet, K-means, TensorFlow (CNNs)
-    
-- **Miebach Consulting of México** (Oct 2018 - Jun 2019)
-  - Role: Enterprise Architect Director | Project & Consultant Expert MHE
-  - Client: PUMA corporate Sportwear
-  - Key Projects: Supply chain optimization consulting, Analyzing and optimizing PUMA's supply chain to improve efficiency, reduce costs, and enhance customer satisfaction..
-     - ** Supply Chain Optimization**: Conducted advanced analytics and machine learning models to streamline supply chain processes, saving 15% in logistics costs.
-     - ** Outcomes: Simuilations with Pro-model differente scenaries for increase Fillrate, OTD, Throughput, Less traveling
-     - ** Enchance Supply chain visibility: enabling better decision-making and risk management with Values Stream Mapping (As-Is) Vs (To-Be) ans creating new Scenaries with (What-If)
-     - ** Increase Deliveries: Synchronization Mfg. vs market increase demand
-     - ** Demand Forecasting and Planning: Ingestion historical data and market trends to predict future demand more accurately, enabling better planning and synchronization of manufacturing and delivery schedules.
-     - ** Transportation Optimization: Optimize transportation routes and schedules with TMS to ensure timely delivery of products in all domestic market, reducing lead times and improving customer satisfaction.
-  - Libraries used: CPLEX, scikit-learn, TensorFlow.
+The links below are *evidence of material available to inspect*, not a claim that every repository is an original commercial deployment.
 
+| Repository | Why review it | Evidence category |
+| --- | --- | --- |
+| [AI / LLM Solutions Architect Project](https://github.com/guillermo-gomez/Repo-AI-LLM-Solutions-Architect-Project) | Cloud-agnostic architecture and evaluation criteria for an AI/LLM solution | Training / reference template |
+| [RAG DeepSeek](https://github.com/guillermo-gomez/RAG_DeepSeek) | Retrieval-augmented AI engineering exploration | Public technical project; verify status in repo |
+| [Architecture Decision Record](https://github.com/guillermo-gomez/architecture-decision-record) | ADR approaches and reusable templates | Reference resource; third-party attribution applies |
+| [IoMT / FHIR](https://github.com/guillermo-gomez/iomt-fhir) | Healthcare interoperability exploration | Public technical project; verify status in repo |
+| [Cloud Lakehouse Labs](https://github.com/guillermo-gomez/cloud-lakehouse-labs) | Data engineering and lakehouse exercises | Laboratory / learning |
+| [Picking Route](https://github.com/guillermo-gomez/picking-route) | Operations-research and routing exploration | Public technical project; verify status in repo |
+| [MES Critical Manufacturing](https://github.com/guillermo-gomez/MES_Critical_Manufacturing) | Industrial MES CLI reference | **Fork / upstream project** — not claimed as original author |
 
+## Agentic software engineering: evidence I measure
 
+The point of an agentic engineering factory is **not the number of agents**. It is *verified* reductions in engineering effort and delivery risk on comparable scopes.
 
-## Key Projects
+- **Delivery:** baseline person-hours vs. agent-assisted person-hours, with matched acceptance criteria.
+- **Quality:** tests passed/failed, regression coverage, escaped defects, correction loops and review findings.
+- **Reliability:** p50/p95/p99 latency, error rates, uptime objectives and incident recovery time.
+- **Cost:** model tokens, price per agent task/request, infrastructure cost and total cost of ownership.
+- **Governance:** human approval checkpoints, data provenance, audit trails, access boundaries and trace/span IDs.
 
-### Global Smart Manufacturing | Tekshapers | C&A Retail Fast Fashion
+**Measurement rule:** report the dataset, scope, test environment, run date, baseline, calculation, and artifact or commit. Planned savings and laboratory tests are never labeled realized client benefits.
 
-- ** Demand Forecasting for Retail**
-  - Developed machine learning models for demand forecasting using ARIMA, SARIMA, and LSTM networks to improve inventory management and reduce stockouts across multiple regions.
-  - Technologies: Python, TensorFlow, Keras, Azure ML.
-    
-- ** Supply Chain Network Optimization**
-  - Utilized CPLEX Optimization Studio and Gurobi to optimize supply chain networks, minimizing costs while meeting service level agreements.
-  - Technologies: Python, CPLEX Optimization Studio, Gurobi.
+### Reference architecture — AI decision-to-action loop
 
-- ** Supplier Risk Management**
-  - Applied clustering techniques such as K-Means and hierarchical clustering to categorize suppliers based on risk factors, improving procurement strategies.
-  - Technologies: Python, Scikit-learn.
+```text
+Business question / operating trigger
+       ↓
+Approved data sources → data quality & provenance
+       ↓
+Retrieval / analytics / optimization
+       ↓
+Specialized AI agents (tools, permissions, model routing)
+       ↓
+Deterministic validation + human approval for sensitive actions
+       ↓
+Enterprise API / workflow (where explicitly authorized)
+       ↓
+Observability (quality, traces, latency, cost, adoption)
+```
 
-- ** Logistics Route Optimization**
-  - Implemented route optimization algorithms using genetic algorithms and simulated annealing to reduce transportation costs and delivery times.
-  - Technologies: Python, Google OR-Tools.
+## What I would demonstrate to an external reviewer
 
-### Smart Manufacturing
+**Applied AI & Commerce Intelligence:** a synthetic-data workflow reconciling an e-commerce channel, inventory/3PL data and an ERP-like ledger. Agents flag discrepancies and propose corrections; a person must approve any financial posting. This is a *demonstration concept*, not a claim of a deployed Shopify / NetSuite integration.
 
-- **Warehouse Picking Route Optimization**
-  - Utilized Databricks and Apache Spark to optimize picking routes, improving efficiency and reducing costs.
-  - Technologies: Python, MATLAB, CPLEX Optimization Studio.
+**Decision optimization:** constrained inventory or picking-route example with explicit objective functions, assumptions and reproducible benchmarks. Commercial solver familiarity must be distinguished from a production solver deployment.
 
-- **AGVs and PTL Systems Implementation**
-  - Designed and implemented automated guided vehicle systems and put-to-light systems in warehouses, integrated with ERP systems like SAP S/4 Hanna.
-  - Technologies: Python, C++, Arduino, ESP32.
+**AI SDLC acceleration:** a controlled comparison of conventional and agent-assisted development with automated tests and quality gates. Any speedup must be backed by the same work scope and run evidence.
 
-### Smart Health
+## Confidentiality, licensing and provenance
 
-- **Cloud-based Health Monitoring**
-  - Developed health monitoring solutions using Azure IoT Hub and computer vision systems for patient tracking.
-  - Technologies: Python, OpenCV, Azure ML.
-    
-### Demand Analysis and Scenario Planning
+Some work involves customer systems, private EPOC repositories and third-party software. Consequently, **not all source code is public**. Private artifacts, client information and sensitive architectures remain protected. A public fork or reference library retains its upstream license and authorship.
 
-- **Demand Forecasting**
-  - Developed robust demand forecasting models using ARIMA, SARIMA, and LSTM networks to enhance inventory management and reduce stockouts.
-  - **Technologies Used**: Python (Pandas, Scikit-learn), R, Azure ML.
+Interested in a technical walkthrough or executive discussion? Please reach out through [LinkedIn](https://www.linkedin.com/in/cuauhtemocgomez).
 
-- **Scenario Planning with AnyLogistics**
-  - Created various supply chain scenarios using AnyLogistics to analyze the impact of different demand and supply variables.
-  - **Technologies Used**: AnyLogistics, Python, Azure ML.
- 
-### MLOps and Advanced Analytics
-
-- **MLOps Implementation**
-  - Implemented end-to-end MLOps pipelines on Azure, automating the deployment, monitoring, and management of machine learning models.
-  - **Technologies Used**: Azure ML, Azure DevOps, Docker, Kubernetes.
-
-- **Advanced Analytics and Reporting**
-  - Conducted comprehensive data analysis and reporting using Power BI, enhancing decision-making processes across various business domains.
-  - **Technologies Used**: Power BI, SQL Server, SSIS, SSRS.
-
-### Optimization Projects
-
-- **Supply Chain Network Optimization**
-  - Leveraged CPLEX Optimization Studio and Gurobi to optimize global supply chain networks, minimizing costs while maintaining high service levels.
-  - **Technologies Used**: Python, CPLEX Optimization Studio, Gurobi.
-
-- **Logistics Route Optimization**
-  - Applied advanced optimization algorithms, including genetic algorithms and simulated annealing, to optimize logistics routes, reducing transportation costs and delivery times.
-  - **Technologies Used**: Python, Google OR-Tools.
-
-## Technical Skills
-
-### Cloud Computing
-
-- **Microsoft Azure**
-  - Azure Synapse, Azure Databricks, Azure Event Hub, Azure Cost Management
-
-- **Google Cloud Platform (GCP)**
-  - Data Analytics, Cybersecurity, Suricata, Splunk, Chronicler
-
-- **Amazon Web Services (AWS)**
-  - H2O LLM, H2O Flow.ai, H2O GPT, Orange, NTKL, Chain Markov
-
-### Data Science
-
-- **Libraries and Frameworks**
-  - TensorFlow, PyTorch, Scikit-learn, Keras
-
-- **Programming Languages**
-  - Python, R, Scala, SQL, C++
-
-- **Visualization Tools**
-  - Power BI, Tableau, D3.js
-
-- **Models and Algorithms**
-  - K-Means, Hopfield Networks, CNNs, ARIMA
-
-## DevOps and Project Management
-
-- **CI/CD Pipelines**
-  - Implemented continuous integration and continuous deployment (CI/CD) pipelines using Jenkins, GitHub Actions, and Azure DevOps to automate the build, test, and deployment processes.
-  - Technologies: Jenkins, GitHub Actions, Azure DevOps.
-
-- **Infrastructure as Code (IaC)**
-  - Managed cloud infrastructure using IaC tools such as Terraform and AWS CloudFormation, ensuring reproducible and scalable environments.
-  - Technologies: Terraform, AWS CloudFormation.
-
-### Project Management
-
-- **CMMI (Capability Maturity Model Integration)**
-  - Implemented CMMI practices to improve process maturity and achieve higher performance levels, focusing on continuous process improvement.
-
-- **Scrum**
-  - Led Scrum teams to deliver high-quality software increments through iterative and incremental practices. Facilitated daily stand-ups, sprint planning, sprint reviews, and retrospectives.
-  - Certifications: Certified Scrum Master (CSM).
-
-- **Agile**
-  - Applied Agile methodologies to enhance team collaboration, flexibility, and customer satisfaction. Utilized Agile frameworks to manage complex projects and ensure timely delivery.
-  - Certifications: PMI-Agile Certified Practitioner (PMI-ACP).
-
-
-## Education and Certifications
-
-### Academic Background
-
-- **Master's in Bioengineering and Intelligent Computing** - University of Guadalajara (2023-2024)
-- **Master's in Data Science** - Universidad Tecnológica Latam (2022-2024)
-- **Master's in Artificial Intelligence** - Universidad TecMilenio (2022-2024)
-- **MBA in Business Administration** - University of Guadalajara (2000-2002)
-- **Bachelor's in Electromechanical Engineering** - University of Guadalajara (1986-1991)
-
-### Certifications
-
-- **Databricks Lakehouse Platform Accredited Fundamental** (2024)
-- **Google Data Analytics Professional Certified** (2024)
-- **Google Specialization in Cybersecurity** (2024)
-- **IBM Machine Learning Specialist** (2023)
-- **Enterprise Architect, TOGAF 9.2** (By Open University of Australia)
-
-## Languages and Management Skills
-
-### Languages
-
-- Spanish (native)
-- English (C2 advanced)
-- French (B1)
-- German (A2)
-
-### Management Skills
-
-- Project management (PMP)
-- Decision making and leadership
-- Conflict resolution and negotiation
-- Business models CANVAS
-- Problem solving PDCA, QRQC, A3, A2, 5W+2H, FTA
-
-## Contact
-
-- **Email:** [guillermo-gomez00@live.com](mailto:guillermo-gomez00@live.com)
-- **LinkedIn:** [Cuauhtemoc Gomez](https://www.linkedin.com/in/cuauhtemocgomez)
-- **GitHub:** [github-Guillermo-Gomez]((https://github.com/guillermo-gomez/))
-- **Phone:** +1 210-891-1233 | +52 33-1129-0760
+---
+*Portfolio presentation updated November 2026. Public repositories are independently inspectable; metrics and claims should be verified against their supporting artifacts.*
